@@ -8,7 +8,7 @@ When you come across this SDK/ABI, you most likely are looking for security engi
 
 The observable results from doing the **tests** on their structures (on Linux/Windows) somehow did confused me.
 
-I hope that this explains why I don't leave most of the cryptography functions with no **ClearKey** parameters.
+I hope that this explains why I leave most of the cryptography functions with no **ClearKey** parameters.
 
 To use this with fewer operational failure while maximizing security.
 

@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Authors>Chew Lik Hern</Authors>
+    <Version>0.0.2.0</Version>
+    <AssemblyName>WolfSodium</AssemblyName>
+    <PackageId>WolfSodium</PackageId>
+    <PackageTags>libsodium,ASodium,wolfssl</PackageTags>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/Chewhern/WolfSodium</RepositoryUrl>
+    <OutputType>Library</OutputType>
+    <PackageProjectUrl>https://github.com/Chewhern/WolfSodium</PackageProjectUrl>
+    <PreserveCompilationContext>true</PreserveCompilationContext>
+    <Description>Hardened modified wolfssl for C#</Description>
+    <AssemblyVersion>0.0.2.0</AssemblyVersion>
+    <FileVersion>0.0.2.0</FileVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ASodium" Version="0.6.9" />
+  </ItemGroup>
+
+</Project>
